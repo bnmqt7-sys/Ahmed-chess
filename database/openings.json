@@ -1,0 +1,482 @@
+[
+ {
+  "eco": "A00",
+  "en": "Grob Attack",
+  "ar": "هجوم غروب",
+  "moves": "g4"
+ },
+ {
+  "eco": "A00",
+  "en": "Polish Opening",
+  "ar": "الافتتاحية البولندية",
+  "moves": "b4"
+ },
+ {
+  "eco": "A01",
+  "en": "Nimzowitsch-Larsen Attack",
+  "ar": "",
+  "moves": "b3"
+ },
+ {
+  "eco": "A02",
+  "en": "Bird Opening",
+  "ar": "افتتاحية بيرد",
+  "moves": "f4"
+ },
+ {
+  "eco": "A04",
+  "en": "Réti Opening",
+  "ar": "افتتاحية ريتي",
+  "moves": "Nf3"
+ },
+ {
+  "eco": "A07",
+  "en": "King's Indian Attack",
+  "ar": "هجوم الهندي الملكي",
+  "moves": "Nf3 d5 g3"
+ },
+ {
+  "eco": "A10",
+  "en": "English Opening",
+  "ar": "الافتتاحية الإنجليزية",
+  "moves": "c4"
+ },
+ {
+  "eco": "A20",
+  "en": "English: Reversed Sicilian",
+  "ar": "الإنجليزية: الصقلي المعكوس",
+  "moves": "c4 e5"
+ },
+ {
+  "eco": "A40",
+  "en": "Queen's Pawn Game",
+  "ar": "لعبة بيدق الملكة",
+  "moves": "d4"
+ },
+ {
+  "eco": "A45",
+  "en": "Indian Game",
+  "ar": "اللعبة الهندية",
+  "moves": "d4 Nf6"
+ },
+ {
+  "eco": "A45",
+  "en": "Trompowsky Attack",
+  "ar": "هجوم ترومبوفسكي",
+  "moves": "d4 Nf6 Bg5"
+ },
+ {
+  "eco": "A46",
+  "en": "Indian Game: Knight to f3",
+  "ar": "",
+  "moves": "d4 Nf6 Nf3"
+ },
+ {
+  "eco": "A50",
+  "en": "Indian Defense",
+  "ar": "",
+  "moves": "d4 Nf6 c4"
+ },
+ {
+  "eco": "A52",
+  "en": "Budapest Gambit",
+  "ar": "مناورة بودابست",
+  "moves": "d4 Nf6 c4 e5"
+ },
+ {
+  "eco": "A57",
+  "en": "Benko Gambit",
+  "ar": "مناورة بينكو",
+  "moves": "d4 Nf6 c4 c5 d5 b5"
+ },
+ {
+  "eco": "A80",
+  "en": "Dutch Defense",
+  "ar": "الدفاع الهولندي",
+  "moves": "d4 f5"
+ },
+ {
+  "eco": "B00",
+  "en": "King's Pawn Game",
+  "ar": "لعبة بيدق الملك",
+  "moves": "e4"
+ },
+ {
+  "eco": "B01",
+  "en": "Scandinavian Defense",
+  "ar": "الدفاع الاسكندنافي",
+  "moves": "e4 d5"
+ },
+ {
+  "eco": "B01",
+  "en": "Scandinavian: Main Line",
+  "ar": "",
+  "moves": "e4 d5 exd5 Qxd5"
+ },
+ {
+  "eco": "B02",
+  "en": "Alekhine's Defense",
+  "ar": "دفاع ألخين",
+  "moves": "e4 Nf6"
+ },
+ {
+  "eco": "B06",
+  "en": "Modern Defense",
+  "ar": "الدفاع الحديث",
+  "moves": "e4 g6"
+ },
+ {
+  "eco": "B07",
+  "en": "Pirc Defense",
+  "ar": "دفاع بيرتس",
+  "moves": "e4 d6 d4 Nf6 Nc3 g6"
+ },
+ {
+  "eco": "B10",
+  "en": "Caro-Kann Defense",
+  "ar": "دفاع كارو-كان",
+  "moves": "e4 c6"
+ },
+ {
+  "eco": "B12",
+  "en": "Caro-Kann: Advance Variation",
+  "ar": "",
+  "moves": "e4 c6 d4 d5 e5"
+ },
+ {
+  "eco": "B13",
+  "en": "Caro-Kann: Exchange Variation",
+  "ar": "",
+  "moves": "e4 c6 d4 d5 exd5 cxd5"
+ },
+ {
+  "eco": "B20",
+  "en": "Sicilian Defense",
+  "ar": "الدفاع الصقلي",
+  "moves": "e4 c5"
+ },
+ {
+  "eco": "B22",
+  "en": "Sicilian: Alapin Variation",
+  "ar": "",
+  "moves": "e4 c5 c3"
+ },
+ {
+  "eco": "B23",
+  "en": "Sicilian: Closed",
+  "ar": "",
+  "moves": "e4 c5 Nc3"
+ },
+ {
+  "eco": "B27",
+  "en": "Sicilian Defense: Open",
+  "ar": "",
+  "moves": "e4 c5 Nf3"
+ },
+ {
+  "eco": "B30",
+  "en": "Sicilian: Rossolimo Attack",
+  "ar": "",
+  "moves": "e4 c5 Nf3 Nc6 Bb5"
+ },
+ {
+  "eco": "B40",
+  "en": "Sicilian: French Variation",
+  "ar": "",
+  "moves": "e4 c5 Nf3 e6"
+ },
+ {
+  "eco": "B50",
+  "en": "Sicilian: Modern Variations",
+  "ar": "",
+  "moves": "e4 c5 Nf3 d6"
+ },
+ {
+  "eco": "B33",
+  "en": "Sicilian: Sveshnikov",
+  "ar": "",
+  "moves": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5"
+ },
+ {
+  "eco": "B70",
+  "en": "Sicilian: Dragon Variation",
+  "ar": "الصقلي: التنين",
+  "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6"
+ },
+ {
+  "eco": "B80",
+  "en": "Sicilian: Scheveningen",
+  "ar": "",
+  "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 e6"
+ },
+ {
+  "eco": "B90",
+  "en": "Sicilian: Najdorf Variation",
+  "ar": "الصقلي: نايدورف",
+  "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6"
+ },
+ {
+  "eco": "C00",
+  "en": "French Defense",
+  "ar": "الدفاع الفرنسي",
+  "moves": "e4 e6"
+ },
+ {
+  "eco": "C01",
+  "en": "French: Exchange Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 exd5 exd5"
+ },
+ {
+  "eco": "C02",
+  "en": "French: Advance Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 e5"
+ },
+ {
+  "eco": "C03",
+  "en": "French: Tarrasch Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 Nd2"
+ },
+ {
+  "eco": "C10",
+  "en": "French: Rubinstein Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 Nc3 dxe4"
+ },
+ {
+  "eco": "C11",
+  "en": "French: Classical Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 Nc3 Nf6"
+ },
+ {
+  "eco": "C15",
+  "en": "French: Winawer Variation",
+  "ar": "",
+  "moves": "e4 e6 d4 d5 Nc3 Bb4"
+ },
+ {
+  "eco": "C20",
+  "en": "King's Pawn Game: Open",
+  "ar": "لعبة الملك المفتوحة",
+  "moves": "e4 e5"
+ },
+ {
+  "eco": "C21",
+  "en": "Danish Gambit",
+  "ar": "مناورة الدنماركي",
+  "moves": "e4 e5 d4 exd4 c3"
+ },
+ {
+  "eco": "C23",
+  "en": "Bishop's Opening",
+  "ar": "افتتاحية الفيل",
+  "moves": "e4 e5 Bc4"
+ },
+ {
+  "eco": "C25",
+  "en": "Vienna Game",
+  "ar": "لعبة فيينا",
+  "moves": "e4 e5 Nc3"
+ },
+ {
+  "eco": "C30",
+  "en": "King's Gambit",
+  "ar": "مناورة الملك",
+  "moves": "e4 e5 f4"
+ },
+ {
+  "eco": "C33",
+  "en": "King's Gambit Accepted",
+  "ar": "",
+  "moves": "e4 e5 f4 exf4"
+ },
+ {
+  "eco": "C40",
+  "en": "King's Knight Opening",
+  "ar": "",
+  "moves": "e4 e5 Nf3"
+ },
+ {
+  "eco": "C42",
+  "en": "Petrov's Defense",
+  "ar": "دفاع بيتروف",
+  "moves": "e4 e5 Nf3 Nf6"
+ },
+ {
+  "eco": "C44",
+  "en": "Scotch Game",
+  "ar": "لعبة سكوتش",
+  "moves": "e4 e5 Nf3 Nc6 d4"
+ },
+ {
+  "eco": "C45",
+  "en": "Scotch Game: Main Line",
+  "ar": "",
+  "moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4"
+ },
+ {
+  "eco": "C46",
+  "en": "Four Knights Game",
+  "ar": "لعبة الأحصنة الأربعة",
+  "moves": "e4 e5 Nf3 Nc6 Nc3 Nf6"
+ },
+ {
+  "eco": "C50",
+  "en": "Italian Game",
+  "ar": "اللعبة الإيطالية",
+  "moves": "e4 e5 Nf3 Nc6 Bc4"
+ },
+ {
+  "eco": "C51",
+  "en": "Evans Gambit",
+  "ar": "مناورة إيفانز",
+  "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 b4"
+ },
+ {
+  "eco": "C53",
+  "en": "Giuoco Piano",
+  "ar": "جوكو بيانو",
+  "moves": "e4 e5 Nf3 Nc6 Bc4 Bc5 c3"
+ },
+ {
+  "eco": "C55",
+  "en": "Two Knights Defense",
+  "ar": "دفاع الحصانين",
+  "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6"
+ },
+ {
+  "eco": "C57",
+  "en": "Fried Liver Attack",
+  "ar": "هجوم الكبد المقلي",
+  "moves": "e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5 Nxf7"
+ },
+ {
+  "eco": "C60",
+  "en": "Ruy Lopez",
+  "ar": "روي لوبيز",
+  "moves": "e4 e5 Nf3 Nc6 Bb5"
+ },
+ {
+  "eco": "C65",
+  "en": "Ruy Lopez: Berlin Defense",
+  "ar": "روي لوبيز: دفاع برلين",
+  "moves": "e4 e5 Nf3 Nc6 Bb5 Nf6"
+ },
+ {
+  "eco": "C68",
+  "en": "Ruy Lopez: Exchange Variation",
+  "ar": "",
+  "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Bxc6"
+ },
+ {
+  "eco": "C78",
+  "en": "Ruy Lopez: Morphy Defense",
+  "ar": "",
+  "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O"
+ },
+ {
+  "eco": "C88",
+  "en": "Ruy Lopez: Closed",
+  "ar": "",
+  "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O"
+ },
+ {
+  "eco": "D00",
+  "en": "Queen's Pawn Game: Closed",
+  "ar": "",
+  "moves": "d4 d5"
+ },
+ {
+  "eco": "D00",
+  "en": "Blackmar-Diemer Gambit",
+  "ar": "مناورة بلاكمار-ديمر",
+  "moves": "d4 d5 e4"
+ },
+ {
+  "eco": "D02",
+  "en": "London System",
+  "ar": "نظام لندن",
+  "moves": "d4 d5 Nf3 Nf6 Bf4"
+ },
+ {
+  "eco": "D06",
+  "en": "Queen's Gambit",
+  "ar": "مناورة الملكة",
+  "moves": "d4 d5 c4"
+ },
+ {
+  "eco": "D10",
+  "en": "Slav Defense",
+  "ar": "الدفاع السلافي",
+  "moves": "d4 d5 c4 c6"
+ },
+ {
+  "eco": "D20",
+  "en": "Queen's Gambit Accepted",
+  "ar": "",
+  "moves": "d4 d5 c4 dxc4"
+ },
+ {
+  "eco": "D30",
+  "en": "Queen's Gambit Declined",
+  "ar": "مناورة الملكة المرفوضة",
+  "moves": "d4 d5 c4 e6"
+ },
+ {
+  "eco": "D35",
+  "en": "QGD: Exchange Variation",
+  "ar": "",
+  "moves": "d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5"
+ },
+ {
+  "eco": "D43",
+  "en": "Semi-Slav Defense",
+  "ar": "",
+  "moves": "d4 d5 c4 c6 Nf3 Nf6 Nc3 e6"
+ },
+ {
+  "eco": "D80",
+  "en": "Grünfeld Defense",
+  "ar": "دفاع غرونفيلد",
+  "moves": "d4 Nf6 c4 g6 Nc3 d5"
+ },
+ {
+  "eco": "E00",
+  "en": "Catalan Opening",
+  "ar": "الافتتاحية الكتالونية",
+  "moves": "d4 Nf6 c4 e6 g3"
+ },
+ {
+  "eco": "E10",
+  "en": "Indian Game: Knight to f3 (e6)",
+  "ar": "",
+  "moves": "d4 Nf6 c4 e6 Nf3"
+ },
+ {
+  "eco": "E12",
+  "en": "Queen's Indian Defense",
+  "ar": "الدفاع الهندي للملكة",
+  "moves": "d4 Nf6 c4 e6 Nf3 b6"
+ },
+ {
+  "eco": "E20",
+  "en": "Nimzo-Indian Defense",
+  "ar": "دفاع نيمزو-الهندي",
+  "moves": "d4 Nf6 c4 e6 Nc3 Bb4"
+ },
+ {
+  "eco": "E60",
+  "en": "King's Indian Defense",
+  "ar": "الدفاع الهندي الملكي",
+  "moves": "d4 Nf6 c4 g6"
+ },
+ {
+  "eco": "E61",
+  "en": "King's Indian: Fianchetto Prep",
+  "ar": "",
+  "moves": "d4 Nf6 c4 g6 Nc3 Bg7"
+ }
+]

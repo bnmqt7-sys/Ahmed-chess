@@ -1,0 +1,8 @@
+node_modules/
+android/
+*.jks
+*.keystore
+keystore*
+*.p12
+local.properties
+.env
